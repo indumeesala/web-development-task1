@@ -1,0 +1,59 @@
+body {
+      background-image: url("https://t4.ftcdn.net/jpg/09/36/18/53/360_F_936185369_FVMRZbC91s12KlQ0p1TGv9X6LouQi41z.jpg");  
+      background-size: cover;                  
+      background-position: center;            
+      background-repeat: no-repeat;            
+      height: 90vh;                           
+      margin: 0;
+      color:black;
+    }
+
+.recipe {
+    background-color:rgb(247, 204, 211);
+      border-radius: 10px;       
+      padding: 20px;             
+      margin: 20px auto;         
+      width: 60%;                
+      font-family: Arial, sans-serif;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1); 
+}
+.login-box {
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+      width: 300px;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+      border: black;
+      background-color: lightgrey;
+    }
+.login-box  {
+      margin-bottom: 20px;
+      color: #333;
+    }
+.login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #06e619;
+    }
+    .hero h2 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      color: #e60606;
+    }
+
+input[type="button"] {
+      background-color: #4CAF50; 
+      color: white;             
+      padding: 10px 20px;       
+      border: none;             
+      border-radius: 5px;       
+      cursor: pointer; 
+}
+    
